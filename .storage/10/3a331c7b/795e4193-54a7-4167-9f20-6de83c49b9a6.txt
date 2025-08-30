@@ -1,0 +1,11 @@
+$ pnpm run lint
+ ERR_PNPM_NO_SCRIPT  Missing script: lint
+
+Command "lint" not found.
+$ pnpm run build
+
+ ERR_PNPM_NO_SCRIPT  Missing script: build
+
+Command "build" not found.
+$ cd shadcn-ui
+
